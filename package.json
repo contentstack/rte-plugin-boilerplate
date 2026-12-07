@@ -53,8 +53,8 @@
     "author": "Contentstack",
     "license": "MIT",
     "overrides": {
-        "dompurify": "3.4.17",
-        "follow-redirects": "1.16.1",
+        "dompurify": "3.5.0",
+        "follow-redirects": "1.16.2",
         "@babel/runtime": "^7.26.10",
         "lodash": "4.18.1",
         "lodash-es": "4.18.1",
@@ -63,6 +63,16 @@
         "picomatch": "2.3.2",
         "postcss": "8.5.12",
         "uuid": "14.0.0",
-        "yaml": "1.10.3"
+        "yaml": "1.10.3",
+        "axios": "1.22.0",
+        "storybook": {
+            "open": "11.0.0"
+        },
+        "js-beautify": {
+            "glob": "14.0.6"
+        },
+        "editorconfig": {
+            "minimatch": "11.0.10"
+        }
     }
 }
